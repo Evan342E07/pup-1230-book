@@ -1,0 +1,119 @@
+{
+  "version": "12.0.0",
+  "mode": "web-http2-preload",
+  "generatedAt": "2026-12-30T07:08:16.781Z",
+  "buildMs": 1169,
+  "entryHtmlBytes": 20345,
+  "appJs": {
+    "file": "assets/app.c55845451e.js",
+    "bytes": 1176463
+  },
+  "stylesCss": {
+    "file": "assets/styles.9a696ba260.css",
+    "bytes": 661249
+  },
+  "gsapBytes": 73357,
+  "fontBytes": 1551784,
+  "paperBytes": 179466,
+  "prologuePreloadCount": 14,
+  "prologuePreloadBytes": 578784,
+  "firstScreenTotalBytes": 4241448,
+  "assetsFileCount": 370,
+  "assetsTotalBytes": 22927915,
+  "manifestSummary": {
+    "prologue-envelope": {
+      "images": 19,
+      "audio": 1
+    },
+    "trifold-unfold": {
+      "images": 10,
+      "audio": 1
+    },
+    "spread-1": {
+      "images": 18,
+      "audio": 1
+    },
+    "spread-2": {
+      "images": 12,
+      "audio": 1
+    },
+    "spread-yunnan": {
+      "images": 29,
+      "audio": 1
+    },
+    "spread-3": {
+      "images": 45,
+      "audio": 1
+    },
+    "spread-4": {
+      "images": 44,
+      "audio": 1
+    },
+    "spread-5": {
+      "images": 36,
+      "audio": 1
+    },
+    "spread-6": {
+      "images": 30,
+      "audio": 1
+    },
+    "spread-7": {
+      "images": 17,
+      "audio": 1
+    },
+    "spread-8": {
+      "images": 26,
+      "audio": 1
+    },
+    "breath-page": {
+      "images": 0,
+      "audio": 1
+    },
+    "spread-9": {
+      "images": 22,
+      "audio": 2
+    },
+    "spread-10": {
+      "images": 3,
+      "audio": 1
+    },
+    "finale": {
+      "images": 26,
+      "audio": 1
+    },
+    "epilogue": {
+      "images": 7,
+      "audio": 1
+    }
+  },
+  "byGroup": {
+    "assets/act2b-yunnan": {
+      "count": 29,
+      "bytes": 835960
+    },
+    "assets/act3-map": {
+      "count": 30,
+      "bytes": 1976654
+    },
+    "assets/act4-5-6": {
+      "count": 105,
+      "bytes": 4510722
+    },
+    "assets/act7-8-9-10": {
+      "count": 98,
+      "bytes": 4636520
+    },
+    "assets/audio": {
+      "count": 11,
+      "bytes": 7518731
+    },
+    "assets/characters": {
+      "count": 40,
+      "bytes": 975780
+    },
+    "assets/prologue-act1-2": {
+      "count": 57,
+      "bytes": 2473548
+    }
+  }
+}
